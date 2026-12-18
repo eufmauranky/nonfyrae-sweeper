@@ -93,4 +93,10 @@ These are measurements of those test cases, not a performance guarantee or a sub
 
 ## Topics
 
-`sat-solver` · `cpp20` · `cnf` · `boolean-satisfiability` · `formal-verification` · `logic-synthesis` · `aig` · `header-only`
+`sat-solver` · `cpp20` · `cnf` · `boolean-satisfiability` · `formal-verification` · `logic-synthesis` · `aig` · `header-only`.
+
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
